@@ -45,16 +45,6 @@ goal       = "Build intelligent systems that solve real problems 🚀"
 
 ---
 
-### 📊 GitHub Stats
-
-<div align="center">
-
-<img height="165em" src="https://github-readme-stats.vercel.app/api?username=kavyagupta&show_icons=true&theme=nord&hide_border=true&title_color=00AACC&icon_color=00D4AA&bg_color=0D1B2A"/>
-<img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kavyagupta&layout=compact&theme=nord&hide_border=true&title_color=00AACC&bg_color=0D1B2A"/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=kavyagupta&theme=nord&hide_border=true&background=0D1B2A&ring=00AACC&fire=00D4AA&currStreakLabel=00AACC"/>
-
-</div>
 
 
 

@@ -9,7 +9,8 @@
 <br/>
 
 <a href="mailto:guptakavyaofficial@gmail.com"><img src="https://img.shields.io/badge/Gmail-0099CC?style=flat-square&logo=gmail&logoColor=white"/></a>
-<a href="https://linkedin.com/in/kavyagupta"><img src="https://img.shields.io/badge/LinkedIn-00AACC?style=flat-square&logo=linkedin&logoColor=white"/></a>
+<a href="www.linkedin.com/in/kavya-gupta-08946b415
+"><img src="https://img.shields.io/badge/LinkedIn-00AACC?style=flat-square&logo=linkedin&logoColor=white"/></a>
 <a href="https://kaggle.com/kavyagupta"><img src="https://img.shields.io/badge/Kaggle-00D4AA?style=flat-square&logo=kaggle&logoColor=white"/></a>
 <img src="https://komarev.com/ghpvc/?username=kavyagupta&style=flat-square&color=0099CC"/>
 
